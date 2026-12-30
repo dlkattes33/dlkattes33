@@ -1,11 +1,51 @@
 # Demetrius L. Kattes
 ### Senior QA Engineer | SDET | Backend & API Quality Engineering
+https://img.shields.io/badge/QA_Experience-14%2B_Years-1769AA?style=for-the-badge
+https://img.shields.io/badge/Focus-Backend_%26_API_QA-245A81?style=for-the-badge
+https://img.shields.io/badge/CI%2FCD-Jenkins_%26_GitHub_Actions-26734D?style=for-the-badge
+https://img.shields.io/badge/Location-New_Jersey-555555?style=for-the-badge
 
 **14+ years of enterprise software QA experience** across EdTech, healthcare, and enterprise SaaS, with expertise in backend validation, secure integrations, distributed systems, and regression testing.
 
 I'm a quality engineer who enjoys understanding how systems work beneath the user interface. My professional background includes REST APIs, SQL, identity and authentication, LMS integrations, accessibility, streaming technologies, and complex environment troubleshooting.
 
 Today, I'm expanding that foundation through hands-on personal projects using **Python, Playwright, Cypress, Docker, Jenkins, and GitHub Actions**.
+## 🛠️ Tech Stack
+
+### Languages & Backend
+https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
+https://img.shields.io/badge/Java-ED8B00?style=flat-square
+https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
+https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black
+https://img.shields.io/badge/SQL-336791?style=flat-square
+https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white
+
+### Test Automation & Quality Engineering
+https://img.shields.io/badge/Playwright-2EAD33?style=flat-square
+https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white
+https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white
+https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white
+https://img.shields.io/badge/REST_Assured-36628A?style=flat-square
+https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white
+https://img.shields.io/badge/Ghost_Inspector-6451A8?style=flat-square
+https://img.shields.io/badge/JMeter-D22128?style=flat-square
+
+### CI/CD & Infrastructure
+https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white
+https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white
+https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white
+https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white
+https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black
+https://img.shields.io/badge/FreeBSD-AB2B28?style=flat-square&logo=freebsd&logoColor=white
+
+### Identity, Integration & Domain Testing
+https://img.shields.io/badge/OAuth_2.0-375A7F?style=flat-square
+https://img.shields.io/badge/SAML-375A7F?style=flat-square
+https://img.shields.io/badge/LDAP-375A7F?style=flat-square
+https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white
+https://img.shields.io/badge/LTI_1.3-1769AA?style=flat-square
+https://img.shields.io/badge/OneRoster-1769AA?style=flat-square
+https://img.shields.io/badge/Healthcare_EDI-287C68?style=flat-square
 
 📍 Lumberton, New Jersey  
 🔗 [LinkedIn](https://linkedin.com/in/demetrius-kattes-22a69111) | [GitHub](https://github.com/dlkattes33)  
@@ -13,13 +53,16 @@ Today, I'm expanding that foundation through hands-on personal projects using **
 
 ---
 
-## Featured Automation Projects
+## 🚀 Featured Automation Projects
 
 These repositories demonstrate my current hands-on automation and CI/CD development. They complement my professional QA experience.
 
 ### 1. [Warehouse API — Python & Microservices Testing](https://github.com/dlkattes33/warehouse_api)
 
 **Python | FastAPI | pytest | Docker | Jenkins | REST APIs**
+
+https://img.shields.io/badge/Tests-23_Passing-2E7D32?style=flat-square
+https://img.shields.io/badge/Stack-Python_%7C_Docker_%7C_Jenkins-1769AA?style=flat-square
 
 A containerized backend testing project covering warehouse inventory, shipments, authentication, and temperature-service integration.
 
@@ -32,6 +75,9 @@ A containerized backend testing project covering warehouse inventory, shipments,
 **Demonstrated result:** 23 passing unit and integration tests in a successful Jenkins pipeline.
 
 ### 2. [Playwright Demo — UI & API Automation](https://github.com/dlkattes33/playwright-demo)
+
+https://img.shields.io/badge/Tests-10_Passing-2E7D32?style=flat-square
+https://img.shields.io/badge/Browsers-Chromium_%7C_Firefox-1769AA?style=flat-square
 
 **TypeScript | Playwright | Chromium | Firefox | Jenkins | GitHub Actions**
 
@@ -46,6 +92,9 @@ A browser automation project exploring maintainable test design, API/UI workflow
 **Demonstrated result:** 10 passing tests in Jenkins.
 
 ### 3. [Cypress Demo — Regression Automation](https://github.com/dlkattes33/cypress-demo)
+
+https://img.shields.io/badge/Tests-117_Passing-2E7D32?style=flat-square
+https://img.shields.io/badge/Specs-19-1769AA?style=flat-square
 
 **JavaScript | Cypress | Chrome | Jenkins | GitHub Actions**
 
