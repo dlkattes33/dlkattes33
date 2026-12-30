@@ -83,7 +83,6 @@ https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&log
 https://img.shields.io/badge/LTI_1.3-1769AA?style=flat-square
 https://img.shields.io/badge/OneRoster-1769AA?style=flat-square
 https://img.shields.io/badge/Healthcare_EDI-287C68?style=flat-square
-
 ---
 
 ## 🧠 Professional Expertise
