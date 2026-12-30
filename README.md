@@ -1,87 +1,157 @@
-# 🧩 Demetrius Kattes — Senior SDET / Backend QA Engineer
+# Demetrius L. Kattes
+### Senior QA Engineer | SDET | Backend & API Quality Engineering
 
-**API Automation • Microservices • Identity & Integrations • CI/CD • Playwright • Cypress • Python**
+**14+ years of enterprise software QA experience** across EdTech, healthcare, and enterprise SaaS, with expertise in backend validation, secure integrations, distributed systems, and regression testing.
 
-> 14+ years validating distributed SaaS platforms across EdTech, healthcare, and SIS environments.
-> This portfolio is a working lab: what I've shipped, what I'm building, and what's next.
+I'm a quality engineer who enjoys understanding how systems work beneath the user interface. My professional background includes REST APIs, SQL, identity and authentication, LMS integrations, accessibility, streaming technologies, and complex environment troubleshooting.
 
----
+Today, I'm expanding that foundation through hands-on personal projects using **Python, Playwright, Cypress, Docker, Jenkins, and GitHub Actions**.
 
-## 🚀 Featured Projects — Published
-
-| # | Repository | Stack | What It Shows |
-|---|-----------|-------|---------------|
-| 1 | [warehouse_api](https://github.com/dlkattes33/warehouse_api) | Python • Docker • Jenkins | Backend API testing framework with containerized services, schema validation, and CI pipelines. Covers microservices, API reliability, and data integrity. |
-| 2 | [playwright-demo](https://github.com/dlkattes33/playwright-demo) | TypeScript • Playwright • GitHub Actions • Jenkins | UI test suite with API + UI hybrid flows, parallel cross-browser execution (Chromium, Firefox), and clean test design. |
-| 3 | [cypress-demo](https://github.com/dlkattes33/cypress-demo) | JavaScript • Cypress • GitHub Actions • Jenkins | Maintainable Cypress regression suite with smoke/regression tagging, JUnit reporting, and CI integration. |
+📍 Lumberton, New Jersey  
+🔗 [LinkedIn](https://linkedin.com/in/demetrius-kattes-22a69111) | [GitHub](https://github.com/dlkattes33)  
+🎯 Open to Senior QA Engineer, QA Automation Engineer, Backend QA, and SDET opportunities
 
 ---
 
-## 🏗️ In Progress
+## Featured Automation Projects
 
-| # | Repository | Stack | What It Will Show |
-|---|-----------|-------|-------------------|
-| 4 | lti-mock-project | Python/Node • LTI 1.3 • OAuth 2.0 | Mock LTI platform and tool: OAuth 2.0 flows, tool launch validation, grade passback, and API contract checks. |
-| 5 | healthcare-api-testing | Python • REST • EDI | Healthcare API testing: roles, patient and claims validation, EDI transaction flows (270/271, 834, 835, 837), and auditability. |
-| 6 | playwright-cucumber | TypeScript • Playwright • Cucumber | BDD automation with Gherkin scenarios, step definitions, and Playwright execution. |
+These repositories demonstrate my current hands-on automation and CI/CD development. They complement my professional QA experience.
 
----
+### 1. [Warehouse API — Python & Microservices Testing](https://github.com/dlkattes33/warehouse_api)
 
-## 🔮 Up Next
+**Python | FastAPI | pytest | Docker | Jenkins | REST APIs**
 
-| # | Repository | Stack | Purpose |
-|---|-----------|-------|---------|
-| 7 | performance-testing-suite | JMeter or k6 • CI | Load tests with pass/fail thresholds and results reporting in the pipeline. |
-| 8 | rest-assured-api-suite | Java • REST Assured | Java API test framework with reusable request/response utilities and contract-style checks. |
-| 9 | microservices-contract-testing | Pact • Schemathesis | Consumer/provider contract tests to catch breaking changes across services. |
-| 10 | aws-pipeline-lab | AWS CodePipeline • CodeBuild • ECS | Pipeline that builds, deploys, and runs automated tests with test-stage gating. |
-| 11 | azure-devops-pipeline-demo | Azure DevOps YAML | Multi-stage pipeline running Playwright and API tests with artifact publishing. |
-| 12 | data-validation-framework | Python • SQL | Reusable checks for data transformations, migrations, and reporting. |
+A containerized backend testing project covering warehouse inventory, shipments, authentication, and temperature-service integration.
 
-*Also on the radar: GhostInspector CI integration, Appium mobile demo, Vibium (WebDriver BiDi) demo.*
+- Unit and integration testing across multiple services
+- REST API and data validation
+- Docker Compose service orchestration and health checks
+- Jenkins pipeline execution, JUnit reporting, and artifact archiving
+- Automated service startup and cleanup
 
----
+**Demonstrated result:** 23 passing unit and integration tests in a successful Jenkins pipeline.
 
-## 🧠 What This Portfolio Demonstrates
+### 2. [Playwright Demo — UI & API Automation](https://github.com/dlkattes33/playwright-demo)
 
-### Backend & API
-- Python API automation with schema validation
-- Microservices testing patterns and data integrity checks
-- REST/JSON validation, SQL verification, log-based debugging
+**TypeScript | Playwright | Chromium | Firefox | Jenkins | GitHub Actions**
 
-### UI Automation
-- Playwright (TypeScript): parallel, cross-browser, API + UI hybrid flows
-- Cypress: smoke/regression tagging, JUnit reporting
-- Cucumber BDD: Gherkin-based specs *(in progress)*
+A browser automation project exploring maintainable test design, API/UI workflows, and cross-browser validation.
 
-### CI/CD & Environments
-- Jenkins pipelines (Dockerized Jenkins, Declarative Pipeline, JUnit and artifact archiving)
-- GitHub Actions workflows
-- Docker-based test environments
-- Cloud pipelines on AWS and Azure *(planned)*
+- Playwright test development in TypeScript
+- Chromium and Firefox test execution
+- UI and API validation patterns
+- Automated CI execution
+- Test result reporting and artifacts
 
-### Identity, Integrations & Domains
-- **EdTech:** LTI 1.3, OAuth 2.0, SAML, LDAP, JWT, One Roster
-- **Healthcare:** EDI claims workflows, patient and claims validation
-- **Warehouse / Logistics:** inventory API and microservice reliability
+**Demonstrated result:** 10 passing tests in Jenkins.
+
+### 3. [Cypress Demo — Regression Automation](https://github.com/dlkattes33/cypress-demo)
+
+**JavaScript | Cypress | Chrome | Jenkins | GitHub Actions**
+
+A regression automation project using Cypress to validate browser interactions, application behavior, and network requests.
+
+- Functional UI and API-oriented test scenarios
+- Smoke and regression organization
+- Headless Chrome execution in Jenkins
+- JUnit XML results and artifact archiving
+- Automated pipeline scheduling and troubleshooting
+
+**Demonstrated result:** 117 passing tests across 19 specifications.
 
 ---
 
-## 🗺️ Roadmap
+## Professional Quality Engineering Background
 
-| Q4 2026 (Now) | Q1 2027 | Q2 2027 |
-|---------------|---------|---------|
-| ✅ warehouse_api | 🔧 healthcare-api-testing | 📋 microservices-contract-testing |
-| ✅ playwright-demo | 📋 performance-testing-suite | 📋 aws-pipeline-lab |
-| ✅ cypress-demo | 📋 rest-assured-api-suite | 📋 azure-devops-pipeline-demo |
-| 🔧 lti-mock-project | | 📋 data-validation-framework |
-| 🔧 playwright-cucumber | | |
+### EdTech, SaaS & Systems Integration
+**SAFARI Montage | Senior QA Engineer / SDET | 2013–2026**
 
-✅ Published &nbsp;&nbsp; 🔧 In progress &nbsp;&nbsp; 📋 Planned
+My professional QA work included:
+
+- Testing REST APIs, backend services, Java service layers, and data ingestion workflows
+- Validating SAML, LDAP, OAuth, JWT, LTI 1.3, OneRoster, and LMS integrations
+- Testing roster synchronization, provisioning, membership services, and grade passback
+- Using Selenium-based automation through Ghost Inspector
+- Extending Java REST Assured API testing utilities
+- Working with SQL, Postman, logs, Splunk, and distributed-system diagnostics
+- Supporting FreeBSD/Linux QA environments, ZFS validation, and service troubleshooting
+- Testing WCAG accessibility, mobile applications, and streaming workflows
+- Supporting regression automation, defect triage, Scrum collaboration, and junior engineer mentoring
+
+### Healthcare & Enterprise Systems
+
+Earlier QA experience includes:
+
+- **Independence Blue Cross:** EDI transactions (270/271, 834, 835, 837), SQL validation, QTP/UFT, and integration testing
+- **Toll Brothers:** Enterprise application functional testing, regression testing, SQL validation, and TFS defect management
 
 ---
 
-## 📫 Contact
+## Technical Skills
 
-- **LinkedIn:** [linkedin.com/in/demetrius-kattes-22a69111](https://linkedin.com/in/demetrius-kattes-22a69111)
-- **GitHub:** [github.com/dlkattes33](https://github.com/dlkattes33)
+| Area | Technologies & Practices |
+| --- | --- |
+| UI Automation | Playwright, Cypress, Selenium via Ghost Inspector |
+| API & Backend | REST/JSON, Postman, Swagger, pytest, REST Assured, schema validation |
+| Programming | Python, Java, JavaScript, TypeScript, SQL, Bash |
+| CI/CD | Jenkins, GitHub Actions, Docker, Git |
+| Systems | Linux, FreeBSD, ZFS, logging, troubleshooting |
+| Identity & Integration | SAML, LDAP, OAuth 2.0, JWT, LTI 1.3, OneRoster |
+| Quality Engineering | Regression, integration, accessibility, performance, data validation |
+| Tools | JMeter, Splunk, Jira, TestRail, Zephyr, TFS |
+
+*My Playwright, Cypress, Docker-based CI, and newer Python automation frameworks are primarily demonstrated through personal GitHub projects. My professional QA experience includes manual, integration, backend, and targeted automation work.*
+
+---
+
+## Current Development Focus
+
+### LTI 1.3 & OAuth 2.0 Integration Lab
+**In progress**
+
+A mock LMS platform and tool integration focused on secure launches, token validation, authorization failures, grade passback, and integration test automation.
+
+### Healthcare API & EDI Testing
+**In progress**
+
+Synthetic healthcare test data and automated validation scenarios for patient, eligibility, enrollment, claims, and EDI workflows.
+
+### Playwright + Cucumber BDD
+**In progress**
+
+Exploring Gherkin scenarios, reusable step definitions, and behavior-driven browser automation.
+
+---
+
+## Next Engineering Milestones
+
+Rather than collecting frameworks, I'm focusing on demonstrating how automation helps solve real quality engineering problems.
+
+1. **Contract testing:** Detect breaking changes between backend services.
+2. **Performance and reliability:** Apply JMeter or k6 thresholds to controlled API workloads.
+3. **Data validation:** Build reusable Python and SQL checks for consistency and transformations.
+4. **CI/CD engineering:** Expand automated quality gates, test reporting, and cloud pipeline experience.
+5. **AI-assisted testing:** Explore responsible use of LLMs for test design, code review, and failure investigation, with independent verification.
+
+Future technology explorations include REST Assured, Pact, Schemathesis, AWS, Azure DevOps, and mobile testing.
+
+---
+
+## My Approach to Quality
+
+I believe strong quality engineering requires more than passing test scripts.
+
+It means understanding business rules, data movement, system boundaries, failure conditions, and the operational environment in which software runs.
+
+My goal is to combine years of enterprise QA judgment with modern automation engineering to help teams deliver software that is reliable, maintainable, secure, and testable.
+
+---
+
+## Connect
+
+I'm pursuing opportunities in **Senior QA Engineering, SDET, Backend QA, and QA Automation**, particularly where API testing, integrations, complex systems, and CI/CD are central to the role.
+
+- [LinkedIn](https://linkedin.com/in/demetrius-kattes-22a69111)
+- [GitHub](https://github.com/dlkattes33)
+
+*Professional experience and personal portfolio work are identified separately throughout this profile.*
